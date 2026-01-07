@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fef7f0;
+  --foreground: #2d1810;
+  --saffron: #ff9933;
+  --saffron-dark: #e67e22;
+  --deep-red: #8b0000;
+  --deep-red-dark: #6b0000;
+  --gold: #ffd700;
+  --cream: #fef7f0;
+  --brown: #8b4513;
+  --brown-light: #d2691e;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-saffron-50: #fff5eb;
+  --color-saffron-100: #ffe5cc;
+  --color-saffron-500: var(--saffron);
+  --color-saffron-600: var(--saffron-dark);
+  --color-saffron-700: #cc6519;
+  --color-red-800: var(--deep-red);
+  --color-red-900: var(--deep-red-dark);
+  --color-gold-400: #ffd966;
+  --color-gold-500: var(--gold);
+  --color-gold-600: #ccac00;
+  --color-cream: var(--cream);
+  --color-brown-500: var(--brown);
+  --color-brown-400: var(--brown-light);
+  --font-sans: ui-sans-serif, system-ui, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #1a0f08;
+    --foreground: #fef7f0;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
